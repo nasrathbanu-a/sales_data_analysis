@@ -1,0 +1,59 @@
+
+╔══════════════════════════════════════════════════════════╗
+        SALES DATA ANALYSIS REPORT - 2024
+╚══════════════════════════════════════════════════════════╝
+
+📊 DATASET OVERVIEW
+───────────────────────────────────────────
+- Total Orders     : 30
+- Total Revenue    : ₹1,157,565
+- Average Order    : ₹38,586
+- Period           : Jan 2024 - Apr 2024
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🌍 REGION WISE INSIGHTS
+───────────────────────────────────────────
+- Top Region       : South (₹398,945)
+- Lowest Region    : West (₹234,490)
+- Insight          : South region contributes 34.5% of total sales.
+                     East & West are nearly equal - opportunity to grow.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📦 CATEGORY WISE INSIGHTS
+───────────────────────────────────────────
+- Top Category     : Electronics (₹1,099,000)
+- Electronics Share: 94.9% of total revenue
+- Insight          : Business is heavily dependent on Electronics.
+                     Clothing & Food need promotional strategies.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📅 MONTH WISE INSIGHTS
+───────────────────────────────────────────
+- Best Month       : February (₹368,692)
+- Lowest Month     : January (₹208,795)
+- Insight          : February spike needs investigation.
+                     Could be festive season or bulk orders.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏆 PRODUCT WISE INSIGHTS
+───────────────────────────────────────────
+- Best Product     : Laptop (₹715,000)
+- Lowest Product   : Biscuits (₹5,750)
+- Insight          : Laptop alone contributes 61.8% of total sales.
+                     Food products (Biscuits, Chocolate) are underperforming.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ KEY RECOMMENDATIONS
+───────────────────────────────────────────
+1. Focus marketing budget on South region - highest ROI
+2. Diversify beyond Electronics - business risk if sales drop
+3. Investigate February spike - replicate that strategy
+4. Bundle Food products with Electronics to boost Food sales
+5. East & West regions need targeted campaigns
+
+══════════════════════════════════════════════════════════
